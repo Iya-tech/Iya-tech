@@ -1,0 +1,23 @@
+<img src="banner.svg" alt="Sofia Albert Panaligan. UI/UX design, frontend, and voice-over." width="100%">
+
+Hi, I'm Sofia! I design websites and apps around the people who use them, then build them in React. I'm a fourth-year BS Information Technology student at PUP Quezon City, and part of the Social Media Management Team of GDG on Campus PUP for 2026–27.
+
+### What I can help with
+
+- **UI/UX design:** website and app screens, and prototypes in Figma
+- **Frontend:** responsive pages in HTML, CSS, JavaScript, React, and TypeScript
+- **Graphic design:** layouts and visuals in Canva
+- **Voice-over:** commercials, educational videos, games, and narrations ([hear a sample](https://www.youtube.com/watch?v=5xoLysQljnM))
+
+### Projects
+
+- **Delivery Management System:** a capstone for Speedex Courier that follows each package from order to delivery. I contributed to the frontend: the shared look of the screens, dark mode, driver phone screens, and public tracking.
+- **[Speedex website](https://speedex-system.vercel.app/):** I redesigned the website and login page to match the delivery system. A teammate has since built on the login.
+- **[Binny](https://github.com/Iya-tech/binny):** a Flutter app that uses AI to help households in the Philippines sort their waste.
+- **[Alaga](https://github.com/brenan02/2-2-collado-OOP):** a Unity game about growing plants found in the Philippines, made by a team of five. I built the main menu and worked on the UI with one teammate.
+
+### Work with me
+
+I'm open to client work, commissions, and collabs. Send me what you need and when you need it.
+
+[sofiaduos2015@gmail.com](mailto:sofiaduos2015@gmail.com) or [LinkedIn](https://www.linkedin.com/in/sofia-albert-panaligan-55b445403)
