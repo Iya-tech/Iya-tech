@@ -14,7 +14,7 @@ Hi, I'm Sofia! I design websites and apps around the people who use them, then b
 
 - **Delivery Management System:** a capstone for Speedex Courier that follows each package from order to delivery. I contributed to the frontend: the shared look of the screens, dark mode, driver phone screens, and public tracking.
 - **[Speedex website](https://speedex-system.vercel.app/):** I redesigned the website and login page to match the delivery system. A teammate has since built on the login.
-- **[Binny](https://github.com/Iya-tech/binny):** a Flutter app that uses AI to help households in the Philippines sort their waste.
+- **[Binny](https://github.com/Iya-tech/binny):** a mobile app that uses AI to help households in the Philippines sort their waste. I designed it and built it in Flutter.
 - **Cocoon:** a home safety app with safety tips, reminders, and emergency contacts. I designed and built it on my own in FlutterFlow, with Firebase.
 - **[Alaga](https://github.com/brenan02/2-2-collado-OOP):** a Unity game about growing plants found in the Philippines, made by a team of five. I built the main menu and worked on the UI with one teammate.
 
