@@ -2,6 +2,8 @@
 
 Hi, I'm Sofia! I design websites and apps around the people who use them, then build them in React and Flutter. I'm a fourth-year BS Information Technology student at PUP Quezon City, and part of the Social Media Management Team of GDG on Campus PUP for 2026–27.
 
+See my work on my portfolio: **[iya-tech.github.io](https://iya-tech.github.io/)**
+
 ### What I can help with
 
 - **UI/UX design:** website and app screens, and prototypes in Figma
