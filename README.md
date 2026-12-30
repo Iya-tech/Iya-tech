@@ -10,14 +10,14 @@ See my work on my portfolio: **[iya-tech.github.io](https://iya-tech.github.io/)
 - **Frontend:** responsive pages in HTML, CSS, JavaScript, React, and TypeScript
 - **Mobile apps:** Flutter and FlutterFlow apps with Firebase
 - **Graphic design:** layouts and visuals in Canva
-- **Voice-over:** commercials, educational videos, games, and narrations ([hear a sample](https://www.youtube.com/watch?v=5xoLysQljnM))
+- **Voice-over:** commercials, educational videos, games, and narrations ([hear a sample](https://iya-tech.github.io/#voice))
 
 ### Projects
 
 - **Delivery Management System:** a capstone for Speedex Courier that follows each package from order to delivery. I contributed to the frontend: the shared look of the screens, dark mode, driver phone screens, and public tracking.
 - **[Speedex website](https://speedex-system.vercel.app/):** I redesigned the website and login page to match the delivery system. A teammate has since built on the login.
-- **[Binny](https://github.com/Iya-tech/binny):** a mobile app that uses AI to help households in the Philippines sort their waste. I designed it and built it in Flutter.
-- **Cocoon:** a home safety app with safety tips, reminders, and emergency contacts. I designed and built it on my own in FlutterFlow, with Firebase.
+- **[Binny](https://github.com/Iya-tech/binny):** a mobile app that uses AI to help households in the Philippines sort their waste. I designed it and built it in Flutter for my Applications Development and Emerging Technologies class in 2026.
+- **Cocoon:** a home safety app with safety tips, reminders, and emergency contacts. I designed and built it on my own in FlutterFlow, with Firebase, for my Mobile App Development class in 2025.
 - **[Alaga](https://github.com/brenan02/2-2-collado-OOP):** a Unity game about growing plants found in the Philippines, made by a team of five. I built the main menu and worked on the UI with one teammate.
 
 ### Work with me
